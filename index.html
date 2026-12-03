@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invitación Navideña</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{
+  background:#a4121e;
+  background-image: radial-gradient(#fff 1.5px, transparent 1.5px);
+  background-size: 32px 32px;
+  min-height:100vh;
+  display:flex;justify-content:center;align-items:center;
+  padding:20px 15px;
+}
+.luces{position:fixed;top:8px;left:0;width:100%;text-align:center;font-size:26px;letter-spacing:6px;z-index:1}
+.tarjeta{
+  position:relative;z-index:2;
+  width:100%;max-width:430px;
+  background:#fffaf0;
+  border:5px solid #d4af37;
+  border-radius:20px;
+  overflow:hidden;
+  text-align:center;
+  box-shadow:0 15px 30px rgba(0,0,0,.45);
+  padding-bottom:22px;
+}
+/* ENCABEZADO ROJO */
+.top{
+  background:#c1272d;
+  padding:18px 15px 10px;
+  border-bottom:4px solid #d4af37;
+}
+.top .arbol{font-size:58px;line-height:1}
+.top h2{
+  color:#fff;
+  font-size:27px;
+  letter-spacing:2px;
+  margin-top:6px;
+  text-shadow:1px 1px 0 #7a0000;
+}
+.top .linea{width:60%;height:2px;background:#d4af37;margin:10px auto 4px}
+/* CONTENIDO */
+.contenido{padding:18px 22px 0}
+.contenido h1{
+  color:#c1272d;
+  font-size:23px;
+  line-height:1.2;
+  font-weight:normal;
+}
+.contenido h1 span{
+  color:#0f6b3a;
+  font-size:31px;
+  font-weight:900;
+  display:block;
+  letter-spacing:1px;
+  margin-top:2px;
+}
+.contenido p{
+  color:#333;
+  font-size:15px;
+  line-height:1.5;
+  margin:12px 0;
+}
+.fecha{
+  background:#fff;
+  border:2px dashed #d4af37;
+  border-radius:12px;
+  padding:12px 10px;
+  margin:15px 0;
+  color:#333;
+  font-size:15px;
+}
+.fecha b{font-size:17px;color:#000}
+.btn{
+  display:block;
+  background:#25D366;
+  color:#fff;
+  text-decoration:none;
+  font-weight:bold;
+  font-size:18px;
+  padding:15px;
+  border-radius:30px;
+  margin:18px 0 10px;
+  box-shadow:0 5px 0 #128C4B;
+}
+.footer{font-size:13px;color:#888;margin-top:5px}
+</style>
+</head>
+<body>
+
+<div class="luces">🔴🟢🟡🔴🟢🟡🔴🟢🟡🔴🟢</div>
+
+<div class="tarjeta">
+  <!-- PARTE ROJA -->
+  <div class="top">
+    <div class="arbol">🎄</div>
+    <h2>¡ESTÁS INVITADO!</h2>
+    <div class="linea"></div>
+  </div>
+
+  <!-- PARTE BLANCA -->
+  <div class="contenido">
+    <h1>¡Te invito a mi <span>FIESTA NAVIDEÑA!</span></h1>
+    <p>Ven a celebrar conmigo esta época tan especial llena de alegría, música y buena compañía.</p>
+
+    <div class="fecha">
+      <b>📅 SÁB 21 DIC &nbsp;•&nbsp; 7:00 PM</b><br>
+      📍 MI CASA, NEZAHUALCÓYOTL
+    </div>
+
+    <p>Habrá comida, música, regalos y muchas sorpresas 🎁✨</p>
+
+    <!-- CAMBIA TU NUMERO AQUI: 521 + tu numero -->
+    <a class="btn" href="https://wa.me/5215500000000?text=Hola!%20Si%20voy%20a%20tu%20fiesta%20navideña%20🎄">💬 CONFIRMAR POR WHATSAPP</a>
+
+    <div class="footer">Te espero con mucho cariño ❤️</div>
+  </div>
+</div>
+
+</body>
+</html>
